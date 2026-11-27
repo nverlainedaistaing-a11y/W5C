@@ -457,3 +457,28 @@ summary:focus-visible {
 .coffee-bag {
   animation: floatBag 2s ease-in-out 2;
 }
+
+/* ========================================
+   W5C - Animation Accessibility
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header nav a,
+  .button,
+  .feature {
+    transition: none;
+  }
+
+  .hero-copy h1,
+  .hero-copy p,
+  .coffee-bag {
+    animation: none;
+  }
+
+  .button:hover,
+  .button:focus-visible,
+  .button:active,
+  .feature:hover {
+    transform: none;
+  }
+}
