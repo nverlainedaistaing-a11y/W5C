@@ -406,3 +406,54 @@ summary:focus-visible {
   transform: translateY(-5px);
   border-color: var(--pine);
 }
+
+/* ========================================
+   W5C - CSS Keyframe Animations
+   ======================================== */
+
+/* Animation 1: Hero heading slide-in */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.hero-copy h1 {
+  animation: slideIn 0.8s ease-out both;
+}
+
+/* Animation 2: Hero description fade-in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.hero-copy p {
+  animation: fadeIn 1s ease-in 0.4s both;
+}
+
+/* Animation 3: Floating coffee bag */
+@keyframes floatBag {
+  0%, 100% {
+    transform: translateY(0) rotate(-5deg);
+  }
+
+  50% {
+    transform: translateY(-10px) rotate(-5deg);
+  }
+}
+
+.coffee-bag {
+  animation: floatBag 2s ease-in-out 2;
+}
