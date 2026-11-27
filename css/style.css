@@ -360,3 +360,49 @@ summary:focus-visible {
     padding-block: 4rem;
   }
 }
+
+/**********************Addition of W5C Transitions and animations*****************************/
+
+/* ========================================
+   W5C - CSS Transition Effects
+   ======================================== */
+
+/* Transition 1: Navigation link color */
+.site-header nav a {
+  transition: color 0.3s ease;
+}
+
+.site-header nav a:hover,
+.site-header nav a:focus-visible {
+  color: var(--clay);
+}
+
+/* Transition 2: Button hover and active effects */
+.button {
+  transition: background-color 0.3s ease,
+              transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.button:hover,
+.button:focus-visible {
+  background-color: var(--pine);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+.button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Transition 3: Feature card elevation */
+.feature {
+  transition: transform 0.3s ease,
+              border-color 0.3s ease;
+}
+
+.feature:hover {
+  transform: translateY(-5px);
+  border-color: var(--pine);
+}
